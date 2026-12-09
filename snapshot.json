@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-12-03",
-  "updatedAt": "2026-12-03T03:19:42.007Z",
-  "exportedAt": "2026-12-03T03:22:37.736Z",
+  "dataAsOf": "2026-12-09",
+  "updatedAt": "2026-12-09T17:32:03.051Z",
+  "exportedAt": "2026-12-09T17:37:45.077Z",
   "districtCode": "CA-22",
   "data": {
     "DISTRICT": {
@@ -155,7 +155,7 @@
         "sourceType": "secondary",
         "hierarchyLevel": 4,
         "dateAccessed": "2026-06-11",
-        "lastVerified": "2026-12-03",
+        "lastVerified": "2026-12-09",
         "confidence": "high"
       },
       "src-calmatters": {
@@ -1933,17 +1933,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-12-03-ca22-auto",
-      "startedAt": "2026-12-03T03:19:35.824Z",
-      "completedAt": "2026-12-03T03:19:42.007Z",
+      "id": "run-2026-12-09-ca22-auto",
+      "startedAt": "2026-12-09T17:31:54.055Z",
+      "completedAt": "2026-12-09T17:32:03.051Z",
       "triggerType": "scheduled",
       "sourcesChecked": 28,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-12-03 for CA-22. Sources checked: 28. LLM verifications: 29. 1 lastVerified bump on unchanged sources."
+      "summary": "Automated refresh completed 2026-12-09 for CA-22. Sources checked: 28. LLM verifications: 29. 1 lastVerified bump on unchanged sources."
     },
-    "NEXT_REFRESH_AT": "2026-12-10T03:19:42.007Z",
+    "NEXT_REFRESH_AT": "2026-12-16T17:32:03.051Z",
     "WEEKLY_REPORT": {
       "id": "wr-ca22-2026-w26",
       "periodStart": "2026-06-22",
